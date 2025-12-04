@@ -299,7 +299,7 @@ export default function Home() {
 
       {!showGallery && (
         <section className="card">
-          <h1 className="text-center">คิดถึงกันมั้ยจ้ะ</h1>
+          <h1 className="text-center">คิดถึงกันมั้ยจ้ะที่รัก</h1>
           <form className="input-area" onSubmit={handleSubmit}>
             <input
               type="text"
