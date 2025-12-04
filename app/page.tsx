@@ -377,7 +377,7 @@ export default function Home() {
                   loop
                   muted
                   autoPlay
-                  poster="/test1.png"
+                  poster="/4.mp4"
                 />
               )}
             </div>
